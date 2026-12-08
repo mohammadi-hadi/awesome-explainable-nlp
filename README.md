@@ -246,7 +246,7 @@ Contributions are welcome. Please read the [contributing guide](CONTRIBUTING.md)
 
 ## Maintainer
 
-**Hadi Mohammadi** — [mohammadi.cv](https://mohammadi.cv)
+**Hadi Mohammadi**, [mohammadi.cv](https://mohammadi.cv)
 
 ## Citation
 

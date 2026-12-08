@@ -31,7 +31,7 @@ Keep descriptions factual and short. Prefer stable links (arXiv, ACL Anthology, 
 2. Verify the link loads.
 3. One entry per pull request is fine; small batches grouped by section are also welcome.
 4. Add the entry to the most fitting section, keeping rough chronological order.
-5. If unsure, open an issue with the "Suggest an entry" template instead — that works just as well.
+5. If unsure, open an issue with the "Suggest an entry" template instead; that works just as well.
 
 New sections: please open an issue first so scope can be discussed. Current plans live in [ROADMAP.md](ROADMAP.md).
 
