@@ -63,6 +63,7 @@ Companion list to the survey [Explainability in Practice: A Survey of Explainabl
 - [The (Un)reliability of Saliency Methods](https://arxiv.org/abs/1711.00867) - Kindermans et al., 2017.
 - [Self-Attention Attribution: Interpreting Information Interactions Inside Transformer](https://arxiv.org/abs/2004.11207) - Hao et al., AAAI 2021.
 - [SmoothGrad: removing noise by adding noise](https://arxiv.org/abs/1706.03825) - Smilkov et al., 2017.
+- [Extracting Lexical Features from Dialects via Interpretable Dialect Classifiers](https://aclanthology.org/2024.naacl-short.5/) - Xie et al., NAACL 2024.
 
 ## Attention Analysis
 
